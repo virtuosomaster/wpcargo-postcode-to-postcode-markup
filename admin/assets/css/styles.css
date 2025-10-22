@@ -1,0 +1,130 @@
+/*
+	ADD LOCATION PAGE
+-----------------------------------*/
+
+.wpcptpm-form-section,
+.wpcptpm-table-section {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.wpcptpm-form-section h4 {
+  margin-top: 0;
+}
+.wpcptpm_btn {
+  background-color: #00a925 !important;
+  padding: 5px 10px !important;
+  color: #fff;
+}
+.wpcptpm-table {
+  width: 100%;
+  text-align: center;
+  border-collapse: collapse;
+}
+.wpcptpm-table td,
+.wpcptpm-table th {
+  padding: 10px;
+  border: 1px solid #eeeeee;
+}
+.wpcptpm-table th {
+  background-color: #00a925;
+  color: #ffffff;
+}
+.wpcptpm_btn:hover {
+  color: #ffffff !important;
+}
+.select2-dropdown {
+  z-index: 999999 !important;
+}
+
+/*
+	ADD WPCSR PAGE
+-----------------------------------*/
+.wpcptpm-form-section:after,
+.wpcptpm-form:after,
+.column-wrap:after {
+  content: "" !important;
+  display: block !important;
+  clear: both !important;
+}
+.wpcptpm_add_table tr td input[type="text"],
+.wpcptpm_add_table tr td select,
+.wpcptpm_add_table tr td textarea,
+.wpcptpm_update_table tr td input[type="text"],
+.wpcptpm_update_table tr td select,
+.wpcptpm_update_table tr td textarea {
+  width: 100%;
+}
+.wpcptpm_add_table tr td,
+.wpcptpm_add_table tr th {
+  padding: 6px;
+}
+.wpcptpm_update_table tr th,
+.wpcptpm_add_table tr th {
+  width: 120px;
+}
+.hide-element {
+  display: none;
+}
+#error_url,
+#update_error_url {
+  color: #ca4a1f;
+}
+
+/*
+	WPCSR BUTTONS
+-----------------------------------*/
+.wpcsr-edit.edit-btn {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #717171;
+  padding: 5px 10px;
+  margin-right: 5px;
+}
+.wpcsr-delete.delete-btn {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #ca4a1f;
+  padding: 5px 10px;
+  margin-right: 5px;
+}
+
+/*
+	Suggestion List
+-----------------------------------*/
+ul#citiesList {
+  box-shadow: 0.3em 0.3em 1em rgb(157 157 157/0.6);
+  background-color: #fff;
+  list-style: none;
+  padding: 10px;
+  position: absolute;
+  z-index: 10;
+  width: 25%;
+  max-height: 300px;
+  overflow-y: scroll;
+}
+#wpcptpm-update-markup ul {
+  box-shadow: 0.3em 0.3em 1em rgb(157 157 157/0.6);
+  background-color: #fff;
+  list-style: none;
+  padding: 10px;
+  position: absolute;
+  z-index: 10;
+  width: 63%;
+  max-height: 300px;
+  overflow-y: scroll;
+}
+ul#citiesList li {
+  padding: 5px;
+  font-family: roboto;
+  font-size: 14px;
+  cursor: pointer;
+}
+ul#citiesList li:not(:last-of-type) {
+  border-bottom: 1px solid #00000012;
+}
+ul#citiesList li i {
+  font-style: normal;
+  padding-right: 10px;
+}
